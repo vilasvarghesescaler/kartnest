@@ -1,0 +1,13 @@
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/RetailApplication.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/config/SampleData.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/controller/ApiExceptionHandler.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/controller/ShopController.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/dto/CheckoutRequest.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/dto/StockRequest.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/model/OrderLine.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/model/OrderStatus.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/model/Product.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/model/ShopOrder.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/repository/OrderRepository.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/repository/ProductRepository.java
+/home/ubuntu/retail-shop/src/main/java/com/kartnest/retail/service/ShopService.java

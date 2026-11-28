@@ -1,0 +1,14 @@
+com/kartnest/retail/model/Product.class
+com/kartnest/retail/repository/OrderRepository.class
+com/kartnest/retail/dto/CheckoutRequest$Item.class
+com/kartnest/retail/controller/ApiExceptionHandler.class
+com/kartnest/retail/model/OrderStatus.class
+com/kartnest/retail/dto/CheckoutRequest.class
+com/kartnest/retail/service/ShopService.class
+com/kartnest/retail/model/OrderLine.class
+com/kartnest/retail/config/SampleData.class
+com/kartnest/retail/controller/ShopController.class
+com/kartnest/retail/repository/ProductRepository.class
+com/kartnest/retail/model/ShopOrder.class
+com/kartnest/retail/RetailApplication.class
+com/kartnest/retail/dto/StockRequest.class
