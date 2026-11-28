@@ -1,5 +1,7 @@
 name: Greeting Workflow
-on: push
+on:
+  push:
+  workflow_dispatch:
 jobs:
   greet:
     runs-on: ubuntu-latest
