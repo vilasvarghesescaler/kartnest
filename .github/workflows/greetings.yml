@@ -1,5 +1,5 @@
 name: Greeting from Scaler
-on: push
+on: [push, workflow_dispatch]
 jobs: 
   vilas-greet: 
     runs-on: ubuntu-latest
