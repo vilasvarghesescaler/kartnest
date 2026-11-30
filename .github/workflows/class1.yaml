@@ -1,8 +1,11 @@
-name: Secret Demo
-on: workflow_dispatch # Allows manual triggering
+name: Conditional Deployment
+on: [push, workflow_dispatch] # Trigger on push or manual dispatch
 jobs:
-  test_job:
-    runs-on: ubuntu-latest # GitHub-managed machine
+  my_project_job:
+    runs-on: ubuntu-latest
     steps:
-      - name: Use Secret
-        run: echo ${{ secrets.MY_SECRET }} # Accessing the secret
+      - name: Build Step
+        run: echo "Building the project..." # This step always runs
+      - name: Deploy Step
+        if: github.ref == 'refs/heads/master' # Condition for deployment
+        run: echo "Deploying the project..." # This step runs only if the condition is true
