@@ -1,10 +1,17 @@
-name: Greeting Workflow
+name: Deploy Application
+
 on:
-  push:
   workflow_dispatch:
+
 jobs:
-  greet:
+  deploy-staging:
     runs-on: ubuntu-latest
+
+    environment: staging
+
     steps:
-      - name: Greet user
-        run: echo "Hello World"
+      - name: Use staging credentials
+        env:
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+        run: |
+          echo "Staging credentials are available"
