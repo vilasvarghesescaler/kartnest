@@ -1,17 +1,8 @@
-name: Deploy Application
-
-on:
-  workflow_dispatch:
-
+name: Secret Demo
+on: workflow_dispatch # Allows manual triggering
 jobs:
-  deploy-staging:
-    runs-on: ubuntu-latest
-
-    environment: staging
-
+  test_job:
+    runs-on: ubuntu-latest # GitHub-managed machine
     steps:
-      - name: Use staging credentials
-        env:
-          SSH_KEY: ${{ secrets.SSH_KEY }}
-        run: |
-          echo "Staging credentials are available"
+      - name: Use Secret
+        run: echo ${{ secrets.MY_SECRET }} # Accessing the secret
